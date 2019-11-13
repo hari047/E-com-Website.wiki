@@ -1,4 +1,4 @@
-# Welcome to the E-com-Website wiki!
+# Welcome to the E-commerce Website wiki!
 
 ***
 
